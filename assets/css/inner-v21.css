@@ -1,0 +1,71 @@
+/* V21 product experience only. Shared home, global nav and footer remain unchanged. */
+main .v20-module-hero .page-hero-inner{gap:clamp(24px,4.6vw,70px)}
+main .v20-module-hero h1{font-size:clamp(2.55rem,4.5vw,5rem);line-height:1.06;letter-spacing:-.045em;text-wrap:balance}
+main .v20-module-hero .page-hero-inner>div:first-child>p{font-size:clamp(1.05rem,1.45vw,1.25rem);line-height:1.65;max-width:38ch;color:#34556a}
+html[lang=ja] main .v20-module-hero h1{letter-spacing:-.025em}
+main .v20-resource-hero{background:linear-gradient(145deg,#102a40,#133c50);border-color:#7295a5;border-radius:14px;gap:20px}
+main .v20-resource-hero h2{max-width:24ch;font-size:clamp(1.55rem,2.7vw,2.5rem);text-wrap:balance}
+main .v20-resource-actions .v20-resource-link{border-color:#9ab5c4;min-height:48px;justify-content:space-between}
+main .v20-resource-actions .btn.white{align-self:start;justify-self:start;color:#12334a;background:white;margin:0}
+main .v20-resource-hero .v20-resource-note{font-size:.94rem}
+main .v20-capabilities article{border-color:#b0c6d1;border-top:3px solid #82aebe;background:#fff}
+main .v20-capabilities article:nth-child(2){border-top-color:#bc794b}
+main .v20-capabilities article:nth-child(3){border-top-color:#679c8b}
+main .v20-workflow-list li{align-items:flex-start;min-height:auto;padding:16px 14px;gap:12px;border-color:#b8cdd6}
+main .v20-workflow-list li>div{min-width:0;flex:1}
+main .v20-workflow-list li strong{display:block;font-size:1rem;line-height:1.45}
+main .v20-workflow-list li p{font-size:.94rem;color:#385568;line-height:1.55;margin:5px 0}
+main .v21-step-button{background:#fff;color:#12334a;border:1px solid #7897a6;border-radius:6px;padding:8px 12px;min-height:44px;font:inherit;font-size:.95rem;font-weight:700;cursor:pointer;margin-top:6px;display:flex;align-items:center;gap:10px}
+main .v21-step-button span{color:#963d13}
+main .v21-step-button:hover,main .v21-step-button[aria-pressed=true]{background:#12364b;border-color:#12364b;color:#fff}
+main .v21-step-button[aria-pressed=true] span,main .v21-step-button:hover span{color:#ffbf92}
+main .v20-workflow-list li.is-current{background:#e2edf1;border-radius:0 7px 7px 0}
+main .v21-workflow-feedback{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 0;border-top:1px solid #b8ccd6}
+main .v21-workflow-feedback p{font-size:1rem;color:#15384d;flex:1 1 200px;margin:0;font-weight:650}
+main .v21-workflow-feedback .btn{min-height:44px}
+main [data-v21-row].is-current>*{background:#fff2e7}
+main .v21-triage-table th:first-child{width:21%}
+main .v21-triage-table th:nth-child(2){width:28%}
+main .v21-triage-table th:nth-child(3){width:23%}
+main .v21-triage-table th:last-child{width:28%}
+main .v21-triage-table[data-v21-stage="0"] tbody th,
+main .v21-triage-table[data-v21-stage="1"] tbody td:nth-child(2),
+main .v21-triage-table[data-v21-stage="1"] tbody td:nth-child(3),
+main .v21-triage-table[data-v21-stage="2"] tbody td:last-child{background:#fff2e7}
+main .v20-status{font-size:.89rem;padding:6px 8px;max-width:100%;overflow-wrap:anywhere}
+main .v20-example-table thead th{font-size:.9rem}
+main .v20-example-table{font-size:1rem}
+main .v20-technical summary{cursor:pointer;color:#16374d;font-weight:750;font-size:1.15rem;line-height:1.4;padding:4px 0;min-height:44px}
+main .v20-technical[open] summary{border-bottom:1px solid #c2d2d9;margin-bottom:16px}
+main .v20-technical summary::marker{color:#984013}
+main .v20-source-panel,main .v20-technical{border-color:#b0c6d1}
+main .v20-video-actions .btn{background:#12364b;border:1px solid #12364b;color:#fff;min-height:46px}
+main .v20-video-actions .btn:hover{background:#24566e}
+main .v20-note{font-size:.93rem!important}
+main .v20-compact-card{border-color:#a9c1cd;min-height:0}
+main .v20-compact-card:hover{border-color:#9c4a24}
+main .v21-chart-button{min-height:44px;margin-top:14px}
+main .v11-chart i{transform-origin:left center}
+main .v21-step-button:focus-visible,main .v20-technical summary:focus-visible,main .v21-chart-button:focus-visible,main [data-v21-reset]:focus-visible{outline:3px solid #9b451f;outline-offset:3px}
+main [data-v21-workflow] [hidden],main [data-v21-chart][hidden]{display:none!important}
+@media(prefers-reduced-motion:no-preference){
+ main .v21-step-button{transition:background .18s,color .18s,border-color .18s}
+ main [data-v21-row]>*{transition:background .22s ease}
+ main .v21-triage-table td,main .v21-triage-table th{transition:background .22s ease}
+ main .v11-chart.v21-chart-play i{animation:v21-chart-reveal .65s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes v21-chart-reveal{from{clip-path:inset(0 88% 0 0)}to{clip-path:inset(0 0 0 0)}}
+}
+@media(max-width:760px){
+ main .v20-module-hero h1{font-size:clamp(2.4rem,9vw,3.4rem)}
+ main .v20-module-hero .page-hero-inner{padding-block:30px 40px}
+ main .v20-workflow-list li{padding:14px 12px}
+ main .v20-status{font-size:.875rem}
+ main .v20-example-table th,main .v20-example-table td{padding:9px 6px}
+ main .v21-triage-table{table-layout:auto;font-size:.9rem}
+ main .v21-triage-table th,main .v21-triage-table td{padding:8px 4px;overflow-wrap:anywhere}
+ main .v21-triage-table th:first-child,main .v21-triage-table th:nth-child(2),main .v21-triage-table th:nth-child(3),main .v21-triage-table th:last-child{width:auto}
+ main .v20-example-table thead th{font-size:.875rem}
+ main .v11-jump .wrap{gap:0 14px}
+}
+@media(max-width:380px){main .v20-example-table{font-size:.89rem} main .v20-status{padding:4px;font-size:.84rem}}
+@media(prefers-reduced-motion:reduce){main .v21-chart-play i,main .v21-step-button,main [data-v21-row]>*{animation:none!important;transition:none!important}}

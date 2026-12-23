@@ -1,0 +1,262 @@
+/* ==========================================================================
+   RxLogix V9 — evidence-led, top-to-bottom visual refinement.
+   Homepage only. Keep the official image, brand and all workbook destinations.
+   Asset layering is a visual reveal of the existing composite picture; it does
+   not redraw hidden surfaces or modify the official letters, geometry or logo.
+   ========================================================================== */
+body[data-page=""]{
+ --rx-v9-ink:#132d42;
+ --rx-v9-text:#364f61;
+ --rx-v9-muted:#526779;
+ --rx-v9-accent:#ad481a;
+ --rx-v9-rule:#d3e1e8;
+ --rx-v9-focus:#a34116;
+}
+body[data-page=""] a:focus-visible,body[data-page=""] button:focus-visible{outline-color:var(--rx-v9-focus)}
+/* 01 — HEADER / HERO. Clearer navigation and balanced typography. */
+@media(min-width:1101px){
+ body[data-page=""] .site-header .brand img{width:145px}
+ body[data-page=""] .nav-button{font-size:.94rem;font-weight:680}
+}
+body[data-page=""] .header-demo.btn.primary{background:#b94c18;border-color:#b94c18;color:#fff}
+body[data-page=""] .header-demo.btn.primary:hover{background:#9c3c12;border-color:#9c3c12}
+body[data-page=""] .v6-hero{
+ background:radial-gradient(ellipse at 77% 45%,#c9e4ee,#e6f1f6 40%,#f8fbfc 68%,#fff 93%);
+}
+.v6-hero-copy p{font-size:clamp(1.04rem,1.38vw,1.2rem);max-width:480px;color:#304e62}
+.v6-hero-actions .btn{min-height:53px;font-weight:740}
+.v6-hero-background-art{gap:8px}
+.v6-hero-background-art figcaption{font-size:.89rem}
+.v6-hero-background-art figcaption a{text-underline-offset:4px;color:#254e66}
+.v6-hero-background-art figcaption a:hover{color:#a34116}
+
+/* Official three-band stack. A single responsive meaningful picture is always
+   present. The decorative copies use the identical local artwork as CSS
+   backgrounds, at the same intrinsic 1400:1193 aspect ratio, with curved-seam
+   polygon approximations. Final state restores the untouched original picture.
+   No JS, timers, video or animation framework; no layout shift when layers settle. */
+.v9-cube-stage{
+ position:relative;isolation:isolate;aspect-ratio:1400/1193;
+ width:min(100%,620px); /* fallback for older CSS engines */
+ width:min(100%,760px,calc((clamp(590px,47vw,720px) - 100px) * 1.1735));
+ margin:auto 0 0;flex:0 0 auto;
+ filter:drop-shadow(0 25px 26px #153f553b);
+}
+.v6-hero-background-art .v9-cube-finished{
+ display:block;width:100%;height:100%;margin:0;
+}
+.v6-hero-background-art .v9-cube-finished img{
+ display:block;width:100%;height:100%;max-height:none;object-fit:contain;filter:none;
+}
+.v9-cube-layers{display:none}
+.v9-cube-layer{
+ position:absolute;inset:0;display:block;
+ background-image:url("../images/platform.webp");
+ background-size:100% 100%;background-repeat:no-repeat;background-position:center;
+ pointer-events:none;
+}
+@media(min-resolution:1.8dppx) and (min-width:761px){
+ .v9-cube-layer{background-image:url("../images/cube.png")}
+}
+/* The masks meet at the visible rounded seams. A small overlap eliminates
+   subpixel gaps at different pixel densities; top-over-middle stacking order
+   makes the final edges seamless before the original picture fades back in. */
+.v9-layer-foundation{
+ z-index:1;
+ clip-path:polygon(0 51%,5% 53.8%,25% 66.3%,45% 80.2%,50% 82.2%,55% 80.2%,75% 66.3%,95% 53.8%,100% 51%,100% 100%,0 100%);
+}
+.v9-layer-middle{
+ z-index:2;
+ clip-path:polygon(0 36.5%,5% 39.1%,25% 51.2%,45% 63.5%,50% 65%,55% 63.5%,75% 51.2%,95% 39.1%,100% 36.5%,100% 51.9%,95% 54.5%,75% 67%,55% 80.8%,50% 83%,45% 80.8%,25% 67%,5% 54.5%,0 51.9%);
+}
+.v9-layer-top{
+ z-index:3;
+ clip-path:polygon(0 0,100% 0,100% 37.3%,95% 39.7%,75% 52%,55% 64%,50% 65.7%,45% 64%,25% 52%,5% 39.7%,0 37.3%);
+}
+/* One page-load entrance, roughly two seconds. Slow/unsupported browsers,
+   printed pages and reduced-motion preferences see the original static image.
+   The hero heading and essential actions are never animated or delayed. */
+@supports (clip-path:polygon(0 0,100% 0,100% 100%,0 100%)){
+ @media screen and (prefers-reduced-motion:no-preference){
+  .v9-cube-layers{position:absolute;inset:0;display:block;pointer-events:none;animation:v9-stack-retire 1.98s linear both}
+  .v9-layer-foundation{animation:v9-stack-foundation .57s cubic-bezier(.2,.78,.28,1) .03s both}
+  .v9-layer-middle{animation:v9-stack-seat .72s cubic-bezier(.2,.8,.3,1) .35s both}
+  .v9-layer-top{animation:v9-stack-seat .8s cubic-bezier(.2,.8,.3,1) .78s both}
+  .v9-cube-finished{animation:v9-stack-finish 1.98s linear both}
+ }
+}
+@keyframes v9-stack-foundation{
+ 0%{opacity:0;transform:translate3d(0,18px,0)}
+ 23%{opacity:1}
+ 100%{opacity:1;transform:translate3d(0,0,0)}
+}
+@keyframes v9-stack-seat{
+ 0%{opacity:0;transform:translate3d(0,-37px,0)}
+ 24%{opacity:1}
+ 100%{opacity:1;transform:translate3d(0,0,0)}
+}
+@keyframes v9-stack-finish{0%,82%{opacity:0}93%,100%{opacity:1}}
+@keyframes v9-stack-retire{0%,93%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}
+/* 02 — SUMMARY AND CUSTOMER TRUST. Keep HOM-03 directly after hero. The moving
+   original-color logos remain continuous and scrollbar-free from V8. */
+body[data-page=""] .v7-summary-surface{
+ background:linear-gradient(110deg,#fdfefe,#eef6f9);border-color:#cbdfe9;
+}
+body[data-page=""] .v7-summary-surface>a strong{font-size:clamp(2.5rem,3.5vw,3.5rem);color:#ab4617}
+body[data-page=""] .v7-summary-surface>a>div{font-size:clamp(.9rem,1.15vw,1.04rem)}
+body[data-page=""] .v7-summary-surface small{font-size:.79rem;color:#3f596c}
+body[data-page=""] .v8-customer-trust .v7-customer-heading h2{font-weight:710;color:#2d4d61}
+.v8-customer-trust .v8-logo-window{scrollbar-width:none}
+.v8-customer-trust .v8-logo-window::-webkit-scrollbar{display:none}
+
+/* 03 — CONSISTENT SECTION HIERARCHY AND SCANNABLE PRODUCT SHORTCUTS. */
+body[data-page=""] .v5-section{padding-block:clamp(55px,5.5vw,83px)}
+body[data-page=""] .section-heading h2{margin-bottom:13px}
+body[data-page=""] .section-heading p,.v5-about-copy>p,.v5-case-copy>p,.v5-trust-copy>p{
+ font-size:clamp(1rem,1.1vw,1.08rem);color:var(--rx-v9-text);line-height:1.66;
+}
+body[data-page=""] .eyebrow{font-size:.78rem;letter-spacing:.085em;font-weight:740}
+body[data-page=""] .btn.outline{border-color:#a9bdc9;color:#213c50}
+body[data-page=""] .btn.outline:hover{background:#f1f7f9;border-color:#b74c19;color:#913b16}
+.v8-product .v5-product-body{padding:35px 24px 23px}
+.v8-product h3{font-size:clamp(1.45rem,2vw,1.86rem);color:#132d42}
+.v8-product-name{font-size:1.02rem;color:#9f4118}
+.v8-product p{font-size:1rem;color:#354f60}
+.v8-product .v5-card-action{font-weight:720;gap:12px}
+.v8-product .v5-card-action>span{width:32px;height:32px;border-color:#d2dce3}
+.v8-product-icon{background:#ad481a}
+
+/* 04 — LIFECYCLE. A little more legible structure and clearly marked foundation. */
+.v5-cycle{padding:22px}
+.v5-cycle-ai>a{font-size:.92rem}
+.v5-cycle-stages>a strong{font-size:1rem;line-height:1.3}
+.v5-cycle-stages small{font-size:.81rem;line-height:1.3;color:#486173}
+.v5-cycle-stages>a{min-height:120px}
+.v5-cycle-data{background:linear-gradient(100deg,#fff1e5,#f4ddc9);font-size:.92rem;color:#713217}
+.v5-cycle-data strong{font-weight:750}
+.v5-lifecycle-link{font-size:.94rem}
+/* 05 — DOMAINS. Preserve the exact eight workbook labels, larger icon and
+   readable text. Do not squeeze longer domain names into single lines. */
+.v5-domain-layout{gap:25px}
+.v5-domain-grid .domain-card{min-height:126px;background:#f6fafc}
+.v5-domain-grid .domain-glyph{width:45px;height:45px;flex-basis:45px}
+.v5-domain-grid .domain-card strong{font-size:.93rem;line-height:1.32}
+.v5-domain-grid .link-arrow{color:#a6481b}
+.v5-domain-photo figcaption{font-size:.81rem;font-weight:620}
+/* 06 — REVIEWER EXAMPLE. Suggestion and human decision are distinct and
+   readable, with the same synthetic review example as the product detail page. */
+.v5-ai-layout{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(24px,4.4vw,65px)}
+.v5-ai-copy>p{font-size:1.06rem;line-height:1.64;color:#d5e1eb}
+.v8-ai-panel{background:#132c41;border-color:#61849e69;padding:21px;box-shadow:0 15px 32px #0b203b42}
+.v8-ai-input small{font-size:.82rem}
+.v8-ai-input strong{font-size:.95rem}
+.v8-ai-step{padding:18px 15px 17px}
+.v8-ai-stage small{font-size:.8rem}
+.v8-ai-step strong{font-size:1.13rem;line-height:1.32}
+.v8-ai-step p{font-size:.91rem;color:#395163;line-height:1.48}
+.v8-ai-status{font-size:.78rem}
+.v6-watch-preview{font-size:.93rem}
+.v6-watch-preview small{font-size:.77rem}
+/* 07 — QUALITATIVE BUSINESS VALUE. No unapproved ROI claims added. */
+.v5-value-links{gap:13px}
+.v5-value-links>a{background:#f6fafb;border-color:#d1e1e8;min-height:96px}
+.v5-value-links p{font-size:.99rem;color:#3a5465}
+.v5-value-links h3{font-size:1.2rem}
+.v5-value-icon{background:#fcf0e5;color:#9e4419}
+/* 08 — TRUST. A light evidence panel reduces the repetition of dark cards
+   across AI, trust, case and footer. Existing real region names only. */
+.v5-global-panel{
+ background:linear-gradient(144deg,#fff,#f2f8fa 82%);color:#132d42;
+ border:1px solid #bfd7e2;
+ box-shadow:0 12px 30px #173d5110;
+}
+.v5-global-panel:before{background:radial-gradient(ellipse at 100% 0%,#bbdce843,transparent 62%)}
+.v5-global-top{color:#466578;font-weight:650;margin-bottom:17px}
+.v5-global-top .rx-line-icon{color:#ae4819}
+.v5-global-panel h3{color:#143047;font-size:clamp(1.65rem,2.6vw,2.35rem);margin-bottom:20px}
+.v5-regions{gap:9px}
+.v5-regions>div{background:#fff;border:1px solid #d0e0e7;padding:13px 14px}
+.v5-region-dot{background:#b45020;box-shadow:0 0 0 3px #fae6d9}
+.v5-regions strong{font-size:1rem;color:#1b3a51}
+.v5-regions small{font-size:.88rem;color:#3f5e71}
+.v5-global-link{color:#9c3e16;font-size:.95rem;text-decoration:underline;text-underline-offset:4px}
+.v5-global-link:hover{color:#71300f}
+.v5-trust-tiles>a{background:#fff;border-color:#ccdfe7}
+.v5-trust-tiles strong{font-size:.95rem}
+/* 09 — EVIDENCE CASE. Keep the original conceptual diagram honest. */
+.v5-case-caption{font-size:.84rem}
+.v5-case-fragments small{font-size:.87rem;font-weight:650}
+.v5-case-foundation strong{font-size:1.04rem}
+.v5-case-outcomes{font-size:1rem;line-height:1.6}
+.v5-case-visual{min-height:325px}
+/* 10 — INLINE FILM. The native controls do the actual playback; the existing
+   in-page size and volume controls remain available and clearly labeled. */
+.v7-film-caption strong{font-size:1.12rem;color:#19384d}
+.v7-film-caption small{font-size:.85rem;color:#476173}
+.v7-film-transcript summary{font-size:.91rem;min-height:44px}
+.v7-film-size,.v7-volume-label{font-size:.9rem}
+.v7-volume-label input{accent-color:#aa4718}
+/* 11 — RESOURCES. Let actual source artwork speak; easier-to-scan short titles. */
+.v5-resource{border-radius:12px}
+.v5-resource-body{padding:24px}
+.v5-resource h3{font-size:clamp(1.17rem,1.45vw,1.4rem);line-height:1.3;letter-spacing:-.02em}
+.v5-resource-body .meta{font-size:.84rem;font-weight:560}
+.v5-resource p{font-size:.98rem;color:#395365;line-height:1.58}
+.v5-resource .v5-card-action{font-size:.92rem;font-weight:730}
+/* 12 — CONVERSION AND FOOTER. Clear, restrained contrast and larger social
+   click targets, no overlay or unapproved contact/chat system. */
+.v5-cta{background:linear-gradient(108deg,#f7ab75,#ef8b4b 58%,#e47832)}
+.v5-cta p{font-size:1.04rem;line-height:1.5;color:#183247}
+.v5-cta .btn.white{min-height:54px;min-width:180px}
+body[data-page=""] .v5-footer-col>a{font-size:.95rem;line-height:1.48}
+body[data-page=""] .v5-footer-brand p{font-size:.94rem;color:#d2e0e8}
+body[data-page=""] .v5-footer-bottom{font-size:.83rem;color:#cbdbe5}
+body[data-page=""] .v5-footer-contact>a{font-size:.91rem;min-height:46px}
+body[data-page=""] .v5-social>a{width:44px;height:44px;min-width:44px;min-height:44px}
+@media(max-width:1100px){
+ .v9-cube-stage{width:min(100%,550px)}
+ .v8-ai-panel{padding:15px}
+ .v8-ai-step{padding:14px 12px}
+ .v5-domain-grid .domain-card{min-height:88px}
+ .v5-domain-grid .domain-glyph{width:38px;height:38px;flex-basis:38px}
+}
+@media(max-width:900px){
+ .v5-ai-layout{grid-template-columns:1fr}
+ .v8-product .v5-product-body{padding-inline:17px}
+ .v5-domain-grid .domain-card{min-height:117px}
+ .v5-domain-grid .domain-glyph{width:43px;height:43px;flex-basis:43px}
+ .v5-resource-body{padding:18px}
+}
+@media(max-width:760px){
+ .v9-cube-stage{width:min(100%,440px);margin:0 auto}
+ .v6-hero-background-art{gap:4px}
+ .v6-hero-copy p{font-size:1.04rem}
+ .v6-hero-actions .btn{min-height:48px}
+ .v6-hero-background-art figcaption{font-size:.83rem}
+ body[data-page=""] .v7-summary-surface>a strong{font-size:clamp(2.16rem,7vw,2.55rem)}
+ body[data-page=""] .v7-summary-surface>a>div{font-size:.86rem}
+ body[data-page=""] .v7-summary-surface small{font-size:.73rem}
+ .v8-product .v5-product-body{padding:35px 22px 22px}
+ .v5-cycle{padding:14px}
+ .v5-cycle-stages>a{min-height:75px}
+ .v5-domain-grid .domain-card{min-height:115px}
+ .v5-domain-grid .domain-card strong{font-size:.91rem}
+ .v8-ai-panel{padding:16px}
+ .v8-ai-step{padding:15px 13px}
+ .v5-case-visual{min-height:295px}
+ .v5-case-fragments small{font-size:.77rem}
+ .v5-resource-body{padding:22px}
+ body[data-page=""] .v5-footer-col>a{display:flex;align-items:center;min-height:44px;margin:0;font-size:.91rem}
+ body[data-page=""] .v5-footer-bottom a,body[data-page=""] .v5-footer-bottom button{min-height:44px;display:inline-flex;align-items:center}
+}
+@media(max-width:380px){
+ body[data-page=""] .v7-summary-surface>a>div{font-size:.79rem}
+ body[data-page=""] .v7-summary-surface small{font-size:.68rem}
+ .v6-hero-copy p{font-size:1rem}
+ .v5-domain-grid .domain-card strong{font-size:.87rem}
+}
+@media(prefers-reduced-motion:reduce),print{
+ .v9-cube-finished{animation:none!important;opacity:1!important}
+ .v9-cube-layers{display:none!important;animation:none!important}
+ .v9-cube-layer{animation:none!important}
+}

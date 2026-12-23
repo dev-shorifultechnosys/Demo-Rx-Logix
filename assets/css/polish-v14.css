@@ -1,0 +1,175 @@
+/* ==========================================================================
+   RxLogix V14 — bilingual final polish
+   Load this last. The V13 component layouts, original artwork and direct HTML
+   routing stay intact. Mobile controls retain a 44px minimum touch area.
+   ========================================================================== */
+
+/* Japanese typography: not a Latin font with individual CJK glyph fallbacks.
+   Use native Japanese system fonts, legal wrapping and relaxed line spacing.
+   Product names retain the official English spelling. */
+html[lang="ja"] body{
+  font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+  font-kerning:normal;line-break:strict;
+}
+html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3{
+  letter-spacing:0;line-height:1.36;word-break:normal;overflow-wrap:anywhere;
+}
+html[lang="ja"] body[data-page=""] .v6-hero-copy h1{
+  font-size:clamp(2.2rem,4.25vw,4.7rem);font-weight:760;line-height:1.25;
+  letter-spacing:0;
+}
+html[lang="ja"] body[data-page=""] .v6-hero-copy p{line-height:1.75;max-width:495px}
+html[lang="ja"] .v5-domain-grid .domain-card strong{line-height:1.45;word-break:normal;overflow-wrap:anywhere}
+html[lang="ja"] .v8-product-name{letter-spacing:0}
+html[lang="ja"] .v5-cta h2{line-height:1.25}
+html[lang="ja"] .v12-event-art strong{font-size:clamp(1.16rem,1.65vw,1.65rem);letter-spacing:0;line-height:1.4}
+html[lang="ja"] .v5-value-photo strong{letter-spacing:0;line-height:1.4}
+html[lang="ja"] .v5-footer-col a{line-height:1.55}
+.v12-editorial-art>div:last-child{min-width:0}
+/* Darken small CTA copy to keep contrast on the darkest gradient stop. */
+body[data-page=""] .v5-cta p{color:#112438}
+time{font-variant-numeric:tabular-nums}
+.v5-resource .meta time,.resource-content .meta time{white-space:normal}
+
+/* Same orange and navy throughout; make keyboard focus visible on white
+   and dark sections without adding ornamental borders to every card. */
+:root{--v14-focus:#a34116;--v14-focus-dark:#ffba8b}
+.site-header a:focus-visible,.site-header button:focus-visible,
+body[data-page=""] main a:focus-visible,body[data-page=""] main button:focus-visible{
+  outline:3px solid var(--v14-focus);outline-offset:3px
+}
+body[data-page=""] .v5-ai a:focus-visible,body[data-page=""] .v5-ai button:focus-visible,
+.site-footer a:focus-visible,.site-footer button:focus-visible,
+.v7-video-stage button:focus-visible{
+  outline:3px solid var(--v14-focus-dark);outline-offset:3px
+}
+.v7-video-stage button:focus-visible{outline-offset:-5px}
+.v5-product-link:focus-visible,.v5-resource>a:focus-visible{
+  outline-offset:-3px
+}
+.site-header .brand{min-height:44px;display:flex;align-items:center}
+.site-header .lang,.site-header .search-icon,.site-header .mobile-toggle{
+  min-width:44px;min-height:44px
+}
+.site-header .header-demo{min-height:44px;font-weight:720}
+.site-header .mobile-menu .menu-link{min-height:44px;display:flex;align-items:center}
+.site-header .mobile-toggle:focus-visible{outline-offset:0}
+.v8-logo-toggle{min-width:44px;min-height:44px;width:44px;height:44px}
+.v7-film-size,.v7-volume-label,.v7-film-transcript summary{min-height:44px}
+.v7-film-transcript summary{display:list-item;line-height:1.6}
+.v6-hero-background-art figcaption a,.v5-lifecycle-link,
+.v5-global-link,.v5-about-actions .text-link,.v6-watch-preview{
+  min-height:44px;display:inline-flex;align-items:center
+}
+.v5-social>a{min-width:44px;min-height:44px}
+.v5-footer-email{min-height:44px;display:inline-flex;align-items:center}
+
+/* Tablet: maintain the one-level mobile menu and all five menu groups,
+   with Demo visible outside the collapsed navigation. */
+@media(max-width:920px){
+  .site-header .header-demo{font-size:.84rem;padding-inline:12px}
+  .site-header .lang{font-size:.78rem;justify-content:center;padding-inline:4px}
+  .site-header .search-icon{width:44px}
+  .site-header .mobile-toggle{width:44px;height:44px}
+}
+
+/* Handhelds: fit controls through token sizing, never by clipping the
+   viewport or removing a required action. Body text stays comfortably
+   readable; cards remain whole links and the architecture stays clickable. */
+@media(max-width:760px){
+  body .site-header .header-inner,
+  body[data-page=""] .site-header .header-inner{
+    height:68px;min-height:68px;padding-inline:clamp(12px,3.5vw,24px);gap:5px
+  }
+  body .site-header .header-inner .brand,
+  body[data-page=""] .site-header .header-inner .brand{flex:0 1 auto;min-width:0}
+  body .site-header .header-inner .brand img,
+  body[data-page=""] .site-header .header-inner .brand img{
+    width:clamp(78px,22vw,112px);max-width:100%;height:auto;object-fit:contain
+  }
+  .site-header .header-actions{gap:3px;flex-shrink:0}
+  .site-header .header-demo{font-size:.8rem;padding-inline:10px;line-height:1.25;min-height:44px}
+  .site-header .lang{min-width:44px;font-size:.78rem;padding-inline:2px}
+  .site-header .search-icon,.site-header .mobile-toggle{width:44px;min-width:44px;height:44px}
+  html{scroll-padding-top:84px}
+  html[lang="ja"] body[data-page=""] .v6-hero-copy h1{
+    font-size:clamp(1.95rem,8.8vw,3.15rem);line-height:1.27
+  }
+  body[data-page=""] .v6-hero-inner{padding-top:32px;padding-bottom:16px}
+  body[data-page=""] .v6-hero-copy p{font-size:1rem;line-height:1.65;margin-block:18px 21px}
+  html[lang="ja"] body[data-page=""] .v6-hero-copy p{line-height:1.75}
+  body[data-page=""] .v6-hero-actions .btn{font-size:.85rem;min-height:48px;padding-inline:12px}
+  body[data-page=""] .v6-hero-background-art figcaption a{font-size:.86rem;line-height:1.4}
+  body[data-page=""] .v7-summary-surface>a{min-height:86px;padding:7px 4px;gap:7px}
+  body[data-page=""] .v7-summary-surface>a>div{
+    font-size:.9rem;line-height:1.35;min-width:0;overflow-wrap:anywhere
+  }
+  body[data-page=""] .v7-summary-surface small{font-size:.79rem;line-height:1.4;margin-top:4px}
+  .v8-customer-trust .v7-customer-heading{min-height:44px}
+  body[data-page=""] .v8-customer-trust .v7-customer-heading h2{
+    max-width:100%;padding-inline:0 51px;font-size:1rem;line-height:1.45
+  }
+  .v8-logo-toggle{right:12px}
+  body[data-page=""] .v8-customer-trust[data-motion="static"] .v7-customer-heading h2{padding-inline:0}
+  .v8-motion-tooltip{max-width:calc(100vw - 34px);white-space:normal;text-align:center}
+  /* Shorten only section whitespace, not touch targets or important copy. */
+  body[data-page=""] .v5-section,
+  body[data-page=""] .v5-section#core-products,
+  body[data-page=""] .v5-ai,body[data-page=""] .v5-trust,
+  body[data-page=""] .v5-about{padding-block:46px}
+  body[data-page=""] .v5-lifecycle{padding-block:42px}
+  body[data-page=""] .v5-cta{padding-block:40px}
+  body[data-page=""] .section-heading{margin-bottom:22px}
+  body[data-page=""] .eyebrow{font-size:.76rem;line-height:1.5;margin-bottom:12px}
+  body[data-page=""] .section-heading p,
+  body[data-page=""] .v5-about-copy>p,body[data-page=""] .v5-case-copy>p,
+  body[data-page=""] .v5-trust-copy>p,body[data-page=""] .v5-lifecycle-head>p,
+  body[data-page=""] .v5-value-links p,body[data-page=""] .v5-resource p,
+  body[data-page=""] .v8-product p{font-size:1rem;line-height:1.62}
+  body[data-page=""] .v5-domain-grid .domain-card{min-height:112px;padding:12px 10px;gap:8px}
+  body[data-page=""] .v5-domain-grid .domain-card strong{font-size:.94rem;line-height:1.4}
+  html[lang="ja"] body[data-page=""] .v5-domain-grid .domain-card strong{line-height:1.5}
+  body[data-page=""] .v5-cycle-stages small{font-size:.86rem;line-height:1.4}
+  body[data-page=""] .v8-ai-step p{font-size:.95rem;line-height:1.55}
+  body[data-page=""] .v8-ai-input small,.v8-ai-stage small{font-size:.84rem}
+  body[data-page=""] .v5-resource-body .meta{font-size:.85rem;line-height:1.5}
+  body[data-page=""] .v5-product .v5-card-action,
+  body[data-page=""] .v5-resource .v5-card-action{font-size:.94rem;min-height:44px}
+  body[data-page=""] .v5-cta-inner{gap:18px}
+  body[data-page=""] .v5-cta .btn.white{min-width:min(180px,100%);max-width:100%}
+  .site-footer.v5-footer .wrap{--pad:clamp(16px,4.2vw,28px)}
+  .site-footer .v5-footer-main{gap:20px 15px;padding-block:31px 23px}
+  .site-footer .v5-footer-col h3{font-size:1rem;margin-bottom:8px}
+  .site-footer .v5-footer-col>a,
+  body[data-page=""] .site-footer .v5-footer-col>a{
+    font-size:.94rem;min-height:44px;margin:0;display:flex;align-items:center
+  }
+  .site-footer .v5-footer-brand img{margin-bottom:12px}
+  .site-footer .v5-social{margin-top:13px}
+  .site-footer .v5-footer-contact{padding:15px;gap:7px}
+  .site-footer .v5-footer-contact>a{min-height:46px;font-size:.9rem}
+  .site-footer .v5-footer-bottom{padding-block:13px 15px}
+  .site-footer .v10-footer-return{padding-block:0 20px}
+}
+@media(max-width:420px){
+  body[data-page=""] .site-header .header-inner .brand img,
+  body .site-header .header-inner .brand img{width:clamp(70px,20.5vw,86px)}
+  .site-header .header-actions{gap:2px}
+  .site-header .header-demo{font-size:.76rem;padding-inline:8px}
+  body[data-page=""] .v7-summary-surface>a>div{font-size:.88rem}
+}
+@media(max-width:340px){
+  body[data-page=""] .site-header .header-inner,
+  body .site-header .header-inner{padding-inline:8px;gap:3px}
+  .site-header .header-demo{padding-inline:6px}
+  .site-header .header-actions{gap:1px}
+  body[data-page=""] .site-header .header-inner .brand img,
+  body .site-header .header-inner .brand img{width:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body[data-page=""] .v8-customer-trust .v7-customer-heading h2{padding-inline:0}
+  .site-header a,.site-header button,body[data-page=""] .btn,
+  .v8-logo-toggle,.v7-play-overlay{transition:none!important}
+  .btn:hover{transform:none}
+}

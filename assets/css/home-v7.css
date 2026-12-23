@@ -1,0 +1,174 @@
+/* RxLogix V7 | Homepage refinement only.
+   Keep white page surfaces (NAV-06), use subtle blue/ivory/mint tints on clickable
+   cards, and use the official orange on meaningful accents and action labels.
+   Legacy V5/V6 CSS is the component foundation; this layer changes only V7 features. */
+:root{
+ --rx-v7-ink:#132d42;
+ --rx-v7-muted:#405b6c;
+ --rx-v7-accent:#ad481a;
+ --rx-v7-line:#cbdce5;
+ --rx-v7-tint:#f0f6f9;
+ --rx-v7-warm:#fbf3ec;
+ --rx-v7-mint:#eaf5f2;
+ --rx-v7-shadow:0 6px 21px #11334b0d;
+}
+/* HERO → compact equation: a single light transition, no second oversized section.
+   All four complete number/label groups remain independent links (HOM-03, USA-02). */
+body[data-page=""] .v6-hero{border-bottom:0}
+.v6-hero-inner{padding-bottom:54px}
+body[data-page=""] .v7-platform-summary{
+ background:linear-gradient(100deg,#fff 0%,#f6fafc 50%,#eaf3f7 100%);
+ border:0;padding:0 0 25px;
+}
+body[data-page=""] .v7-summary-surface{
+ background:linear-gradient(110deg,#f3f8fb 0%,#e8f2f7 100%);
+ border:1px solid #c9dce6;border-radius:11px;
+ box-shadow:0 7px 25px #163e5510;
+ padding:8px 22px;min-height:0;gap:11px;
+ grid-template-columns:minmax(0,1fr) auto minmax(0,1.15fr) auto minmax(0,.9fr) auto minmax(0,1.1fr);
+}
+body[data-page=""] .v7-summary-surface>a{min-height:79px;gap:10px;padding:10px 6px;border-radius:7px}
+body[data-page=""] .v7-summary-surface>a:hover{background:#fff9}
+body[data-page=""] .v7-summary-surface>a strong{font-size:clamp(2.5rem,3.4vw,3.4rem);font-weight:770;color:var(--rx-v7-accent);letter-spacing:-.055em;line-height:1}
+body[data-page=""] .v7-summary-surface>a>div{font-size:clamp(.87rem,1.2vw,1.02rem);font-weight:720;line-height:1.24;color:var(--rx-v7-ink);min-width:0}
+body[data-page=""] .v7-summary-surface small{font-size:.78rem;color:var(--rx-v7-muted);font-weight:450;margin-top:5px;line-height:1.34}
+body[data-page=""] .v7-summary-surface>i{font-size:1.25rem;line-height:1;color:#7798a9;font-weight:400}
+/* Trust logo rail: no visible pause/push button, no infinite animation, no duplicates.
+   On all screen sizes the rail is itself scrollable. The one-time glide is capped
+   at 3.8 seconds and immediately stops on user input. Reduced motion is static. */
+.v7-customer-trust{background:#fff;padding:19px 0 17px;border-bottom:1px solid #e1eaf0}
+body[data-page=""] .v7-customer-heading h2{font-size:clamp(1rem,1.5vw,1.22rem);font-weight:670;line-height:1.4;letter-spacing:-.016em;color:#344d5d;text-align:center;margin:0}
+.v7-logo-window{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#bfced6 transparent;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;max-width:100%;margin-top:9px;scroll-behavior:auto}
+.v7-logo-window::-webkit-scrollbar{height:5px}
+.v7-logo-window::-webkit-scrollbar-thumb{background:#c5d6df;border-radius:10px}
+.v7-logo-window:focus-visible{outline-offset:4px;outline:2px solid #ad481a;border-radius:4px}
+.v7-logo-window[data-dragging="true"]{cursor:grabbing;user-select:none}
+.v7-logo-set{margin:0;padding:0 3px 4px;display:flex;align-items:center;gap:clamp(13px,2.5vw,36px);list-style:none;width:max-content;min-width:100%}
+.v7-logo-item{width:clamp(147px,14.4vw,193px);flex:0 0 auto;display:flex;align-items:center;justify-content:center;min-height:65px}
+.v7-logo-item img{width:100%;height:auto;max-height:94px;object-fit:contain;filter:none;opacity:1;pointer-events:none;user-select:none;display:block}
+/* Contrast and typography: restrained enterprise hierarchy; no extra filler.
+   Keep body text comfortable and headings dense enough for fast scanning. */
+body[data-page=""] h2{color:var(--rx-v7-ink);font-weight:760;line-height:1.095;letter-spacing:-.042em}
+body[data-page=""] h2 em{color:var(--rx-v7-accent)}
+body[data-page=""] .v5-ai h2{color:#fff}
+body[data-page=""] .v5-ai h2 em{color:#f6a166}
+body[data-page=""] .section-heading p,.v5-about-copy>p,.v5-case-copy>p,.v5-trust-copy>p{font-size:1.04rem;line-height:1.7;color:var(--rx-v7-muted)}
+body[data-page=""] .eyebrow{font-size:.76rem;letter-spacing:.105em;font-weight:720;line-height:1.45}
+body[data-page=""] .v5-section{padding-block:clamp(53px,5.5vw,83px)}
+body[data-page=""] .v5-section#core-products{padding-top:clamp(49px,5.1vw,76px)}
+body[data-page=""] .section-heading{margin-bottom:31px}
+/* Product card tones are tied to the existing three product groups. They are not claims.
+   Screenshots, brand artworks, logos and photos are left unmodified. */
+.v5-product{background:var(--rx-v7-tint);border-color:var(--rx-v7-line);box-shadow:var(--rx-v7-shadow);border-radius:11px}
+.v5-product:has(.v5-product-image.report){background:var(--rx-v7-warm);border-color:#e4d4c6}
+.v5-product:has(.v5-product-image.signal){background:var(--rx-v7-mint);border-color:#c9dfd8}
+.v5-product-image{background:linear-gradient(145deg,#dcebf3,#eaf2f7);padding:24px 16px 13px}
+.v5-product-image.report{background:linear-gradient(145deg,#f8e5d7,#f9f1e9)}
+.v5-product-image.signal{background:linear-gradient(145deg,#d7ece7,#e8f4f1)}
+.v5-product-body,.v5-resource-body{padding:24px 24px 25px}
+.v5-product p,.v5-resource p{font-size:.98rem;color:var(--rx-v7-muted);line-height:1.62}
+.v5-product h3,.v5-resource h3{color:var(--rx-v7-ink);font-weight:740;line-height:1.22}
+.v5-product-body .v5-task{font-size:.79rem;font-weight:750}
+.v5-card-action{font-size:.91rem;line-height:1.4;color:var(--rx-v7-accent);border-color:#c9dce5}
+.v5-resource{background:#f1f6f8;border:1px solid var(--rx-v7-line);border-radius:11px;box-shadow:var(--rx-v7-shadow)}
+.v5-resource:nth-child(2){background:#f9f3ee;border-color:#e6d8cc}
+.v5-resource:nth-child(3){background:#edf5f3;border-color:#cddfd9}
+.v5-resource .meta{font-size:.82rem;color:#425d6c}
+.v5-resource-body .meta span{color:var(--rx-v7-accent)}
+/* Data board, domain links, value links and trust tiles share one soft surface family. */
+.v5-lifecycle{background:#f1f6f9}
+.v5-cycle{background:#e7f0f5;border-color:#c4d9e3;box-shadow:var(--rx-v7-shadow);border-radius:12px}
+.v5-cycle-stages>a{background:#f2f7fa;border-color:#cbdce5;box-shadow:none}
+.v5-cycle-stages>a:hover,.v5-domain-grid .domain-card:hover,.v5-value-links>a:hover,.v5-trust-tiles>a:hover{background:#fff8f1;border-color:#c66a36}
+.v5-cycle-data{background:#dbeaf1;border-color:#bfd3de}
+.v5-domain-grid .domain-card{background:#eef5f8;border-color:#cddde5;border-radius:8px;box-shadow:none}
+.v5-domain-grid .domain-card strong{color:var(--rx-v7-ink);font-size:.98rem;font-weight:680}
+.v5-domain-grid .domain-glyph{background:#f9e9dc;color:#a54719}
+.v5-value-links>a{background:#f0f6f8;border-color:#ccdde5;border-radius:9px;min-height:89px}
+.v5-value-links h3{font-size:1.17rem;color:var(--rx-v7-ink)}
+.v5-value-links p{font-size:.94rem;line-height:1.5;color:var(--rx-v7-muted)}
+.v5-trust{background:#eaf3f7;border-color:#d7e6ed}
+.v5-trust-tiles>a{background:#f4f8fa;border-color:#c8dae5}
+.v5-trust-tiles strong{color:var(--rx-v7-ink);font-size:.94rem}
+/* Native inline film: media space is reserved; the photo is the still before playback.
+   The round orange Play overlays ONLY the centre; native controls stay available.
+   Expand changes grid layout inside the page, never a modal or a new window. */
+.v7-about{background:#edf4f7}
+#about-film{scroll-margin-top:95px}
+.v7-about-layout{align-items:center}
+.v7-film-card{margin:0;min-width:0;width:100%;scroll-margin-top:95px}
+.v7-video-stage{position:relative;aspect-ratio:16/9;width:100%;background:#112a40;border-radius:12px;overflow:hidden;box-shadow:0 15px 36px #13344b22;border:1px solid #2b4e63}
+.v7-video-stage video{display:block;width:100%;height:100%;background:#112a40;object-fit:contain;max-width:100%;border:0}
+.v7-video-cover{position:absolute;inset:0;background:linear-gradient(180deg,#071d2e67,transparent 39%);pointer-events:none;display:block}
+.v7-cover-label{position:absolute;top:17px;left:17px;font-size:clamp(.86rem,1.5vw,1.14rem);color:#fff;font-weight:710;text-shadow:0 1px 8px #0d293a;max-width:90%}
+.v7-play-overlay{pointer-events:auto;position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:clamp(56px,6vw,72px);height:clamp(56px,6vw,72px);border-radius:50%;border:1px solid #ffe4ce;background:#ed8138;color:#132b40;display:grid;place-items:center;box-shadow:0 5px 20px #0a213b66;transition:background .2s,transform .2s}
+.v7-play-overlay .rx-line-icon{fill:currentColor;width:29px;height:29px}
+.v7-play-overlay:hover{background:#ffab6e;transform:translate(-50%,-50%) scale(1.04)}
+.v7-film-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 0 10px;color:var(--rx-v7-ink)}
+.v7-film-caption strong{display:block;font-size:1.08rem;line-height:1.3;font-weight:720}
+.v7-film-caption small{font-size:.8rem;line-height:1.45;color:var(--rx-v7-muted);display:block;margin-top:3px}
+.v7-film-tools{display:flex;align-items:center;gap:11px;flex-wrap:wrap;max-width:100%}
+.v7-volume-label{display:flex;align-items:center;gap:7px;font-size:.84rem;font-weight:620;min-height:44px}
+.v7-volume-label input{width:80px;max-width:32vw;accent-color:#ad481a;cursor:pointer}
+.v7-film-size{display:inline-flex;align-items:center;gap:7px;border:1px solid #aec4d2;background:#f4f8fa;color:var(--rx-v7-ink);border-radius:6px;min-height:44px;padding:9px 12px;font-size:.86rem;font-weight:650}
+.v7-film-size:hover{border-color:#b64d1b;background:#fff4eb}
+.v7-film-size .rx-line-icon{width:17px;height:17px}
+.v7-film-transcript{border-top:1px solid #c9dce6;color:var(--rx-v7-ink);padding:6px 0}
+.v7-film-transcript summary{font-size:.88rem;font-weight:700;cursor:pointer;min-height:35px;padding:8px 2px}
+.v7-film-transcript p{font-size:.91rem;margin:8px 0;max-width:70ch;color:var(--rx-v7-muted)}
+.v7-film-transcript a{font-size:.88rem;color:#a44717;text-decoration:underline;text-underline-offset:3px}
+.v7-film-error{background:#fff1e6;border-radius:7px;padding:12px;color:#733915;font-size:.91rem}
+.v7-about-layout[data-film-expanded="true"]{grid-template-columns:minmax(0,1fr);gap:26px}
+.v7-about-layout[data-film-expanded="true"] .v5-about-copy{max-width:800px}
+.v7-about-layout[data-film-expanded="true"] .v7-film-card{max-width:100%}
+.v7-about-layout[data-film-expanded="true"] .v7-video-stage{max-width:1100px;margin:0 auto}
+.v7-about-layout[data-film-expanded="true"] .v7-film-caption,.v7-about-layout[data-film-expanded="true"] .v7-film-transcript{max-width:1100px;margin-inline:auto}
+@media(max-width:1000px){
+ body[data-page=""] .v7-summary-surface{padding:7px 13px;gap:8px}
+ body[data-page=""] .v7-summary-surface>a{gap:7px;min-height:76px}
+ body[data-page=""] .v7-summary-surface>a strong{font-size:2.55rem}
+ body[data-page=""] .v7-summary-surface small{font-size:.73rem}
+ .v5-product-body,.v5-resource-body{padding:20px}
+ .v5-product-image{padding-inline:11px}
+}
+@media(max-width:900px){
+ body[data-page=""] .v7-summary-surface{grid-template-columns:minmax(0,1fr) 13px minmax(0,1fr);gap:5px 10px}
+ body[data-page=""] .v7-summary-surface>i{display:block;text-align:center}
+ body[data-page=""] .v7-summary-surface>i:nth-of-type(2){display:none}
+ body[data-page=""] .v7-summary-surface>a{padding:11px;min-height:74px}
+ .v7-summary-surface>a:nth-of-type(n+3){border-top:1px solid #cbdce4;border-radius:0 0 6px 6px}
+ .v7-film-caption{align-items:flex-start}
+}
+@media(max-width:760px){
+ .v6-hero-inner{padding-bottom:19px}
+ body[data-page=""] .v7-platform-summary{padding-bottom:17px}
+ body[data-page=""] .v7-summary-surface{padding:8px 10px;gap:1px 5px}
+ body[data-page=""] .v7-summary-surface>a{min-height:70px;padding:7px 1px;gap:6px}
+ body[data-page=""] .v7-summary-surface>a strong{font-size:clamp(2.18rem,7vw,2.55rem)}
+ body[data-page=""] .v7-summary-surface>a>div{font-size:.87rem}
+ body[data-page=""] .v7-summary-surface small{font-size:.72rem;line-height:1.3;margin-top:3px}
+ .v7-customer-trust{padding:16px 0 13px}
+ body[data-page=""] .v7-customer-heading h2{font-size:1rem}
+ .v7-logo-item{width:142px;min-height:67px}
+ .v7-logo-set{gap:17px}
+ .v5-product-body,.v5-resource-body{padding:22px}
+ .v5-domain-grid .domain-card strong{font-size:.85rem}
+ .v7-film-caption{gap:9px}
+ .v7-film-tools{gap:9px}
+ .v7-film-size{padding:9px 10px}
+ .v7-video-stage{border-radius:9px}
+ .v7-cover-label{top:10px;left:12px}
+}
+@media(max-width:380px){
+ body[data-page=""] .v7-summary-surface>a>div{font-size:.79rem}
+ body[data-page=""] .v7-summary-surface>a strong{font-size:2.05rem}
+ body[data-page=""] .v7-summary-surface small{font-size:.68rem}
+ .v7-volume-label input{width:62px}
+}
+@media(prefers-reduced-motion:reduce){
+ .v7-logo-window{overflow:visible;touch-action:auto}
+ .v7-logo-set{width:100%;min-width:0;flex-wrap:wrap;justify-content:center;gap:12px}
+ .v7-logo-item{width:clamp(115px,17vw,165px)}
+ .v7-play-overlay{transition:none}
+ .v7-play-overlay:hover{transform:translate(-50%,-50%)}
+}

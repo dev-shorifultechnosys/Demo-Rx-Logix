@@ -1,0 +1,145 @@
+/* V22: module-only accessibility, icon and bilingual responsive corrections.
+   Do not alter approved global shell, homepage CSS, menu controller or footer. */
+main .v20-module-hero h1{word-break:normal;overflow-wrap:normal;line-height:1.09}
+main .v20-module-hero .page-hero-inner>div:first-child{min-width:0}
+main .v20-module-hero .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px}
+main .v20-module-hero .btn .action-icon{display:grid;place-items:center;flex:0 0 18px;width:18px;height:18px}
+main .v20-module-hero .btn .action-icon svg{display:block;width:18px;height:18px;flex:none}
+/* Explicit grid centering prevents legacy broad span styles from disabling icon centering. */
+main .v20-capabilities .v11-symbol,
+main .v20-ai-narrative>div>.v11-symbol,
+main .v20-evidence-section .v11-symbol,
+main .v11-example .example-header>.v11-symbol,
+main .v20-compact-card .v11-symbol,
+main .v20-resource-icon,
+main .v20-video-icon{
+ display:grid;place-items:center;align-content:center;justify-content:center;
+ width:44px;height:44px;min-width:44px;min-height:44px;flex:0 0 44px;
+ line-height:1;padding:0;box-sizing:border-box;border-radius:9px;
+}
+main .v20-capabilities .v11-symbol svg,
+main .v20-ai-narrative>div>.v11-symbol svg,
+main .v20-evidence-section .v11-symbol svg,
+main .v11-example .example-header>.v11-symbol svg,
+main .v20-compact-card .v11-symbol svg,
+main .v20-resource-icon svg,
+main .v20-video-icon svg{display:block;width:23px;height:23px;max-width:none;max-height:none;flex:none;stroke-width:1.75;margin:0}
+main .v20-ai-narrative>div{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;gap:14px}
+main .v20-ai-narrative>div>.v22-ai-copy{display:block;padding:0;min-width:0}
+main .v20-ai-narrative>div>.v22-ai-copy small{font-size:.9rem;line-height:1.45}
+main .v20-ai-narrative>div>.v22-ai-copy strong{font-size:1.06rem;line-height:1.6;overflow-wrap:break-word}
+main .v20-ai-narrative>div:nth-child(2)>.v11-symbol{color:#ffd2a6;background:#ffffff0d;border-color:#829aa3}
+main .v20-ai-narrative>div:nth-child(3)>.v11-symbol,main .v20-ai-narrative>div:nth-child(4)>.v11-symbol{color:#b8e4d6;background:#ffffff0d;border-color:#789a9b}
+main .v11-example .example-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+main .v11-example .example-header>div{min-width:0}
+main .v11-example .example-header h3{margin:8px 0 0;line-height:1.35;overflow-wrap:normal}
+main .v22-example-intro{display:flex;align-items:center;gap:12px;font-size:.92rem;font-weight:650;color:#c4dbe6;line-height:1.45}
+main .v22-hero-example{gap:17px;padding:clamp(22px,3vw,42px);min-width:0}
+main .v22-hero-example h2{max-width:none;line-height:1.2;letter-spacing:-.025em;font-size:clamp(1.45rem,2.5vw,2.25rem);margin:0;text-wrap:balance}
+main .v22-hero-facts{display:grid;gap:8px;margin:0;padding:0}
+main .v22-hero-facts>div{min-width:0;display:grid;grid-template-columns:minmax(0,1fr);column-gap:10px;row-gap:3px;border-top:1px solid #56798b;padding:12px 2px}
+main .v22-hero-facts>div>dt>svg{display:block;width:20px;height:20px;color:#ffbf93;flex:none}
+main .v22-hero-facts dt{display:flex;align-items:center;gap:10px;min-width:0;color:#bed8e5;font-size:.88rem;line-height:1.4;font-weight:600}
+main .v22-hero-facts dd{padding-left:30px;color:#fff;font-size:1.04rem;font-weight:700;line-height:1.5;margin:0;overflow-wrap:break-word}
+main .v22-triage .v22-hero-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+main .v22-triage .v22-hero-facts>div{padding:12px;border:1px solid #587d90;border-radius:8px;background:#183c51}
+main .v22-triage .v22-hero-facts>div:last-child>dt>svg{color:#b6e3d5}
+main .v22-gateway .v22-hero-facts>div{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center}
+main .v22-gateway .v22-hero-facts dd{padding-left:0}
+main .v22-portal .v22-hero-facts>div:last-child{border:1px solid #6e9d98;border-radius:8px;background:#1c4a52;padding:11px}
+main .v22-portal .v22-hero-facts>div:last-child>dt>svg{color:#c1eadb}
+main .v20-resource-actions .v22-source-link,main .v20-resource-actions .v22-video-link{
+ display:grid;grid-template-columns:minmax(0,1fr) 18px;gap:10px;align-items:center;justify-content:start;text-align:left;
+ padding:11px 13px;min-height:48px;border-color:#82a1b2;
+}
+main .v20-resource-actions .v22-video-link{grid-template-columns:18px minmax(0,1fr) 18px}
+main .v20-resource-actions .v20-resource-link>span{color:#fff;min-width:0;overflow-wrap:break-word}
+main .v20-resource-actions .v20-resource-link>svg{width:18px;height:18px;display:block;color:#ffc69f;flex:none}
+main .v20-resource-actions .v20-resource-link>svg:last-child{justify-self:end}
+main .v20-resource-hero .v20-resource-note{line-height:1.55;color:#d4e4e9;font-size:.9rem}
+main .v22-capabilities .v11-problem h2{max-width:25ch;line-height:1.2;text-wrap:balance}
+main .v20-capabilities{gap:16px}
+main .v20-capabilities article{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:14px;align-items:start;min-height:146px;padding:20px}
+main .v20-capabilities article>.v11-symbol{grid-row:1/3;align-self:start}
+main .v20-capabilities article h3{margin:1px 0 6px;line-height:1.35;font-size:1.16rem}
+main .v20-capabilities article p{margin:0;line-height:1.58;overflow-wrap:break-word}
+main .v20-workflow-list{border-left:0;gap:10px}
+main .v20-workflow-list li{position:relative;border:1px solid #a9c0cc;border-radius:10px;background:#fff;padding:15px;align-items:start}
+main .v20-workflow-list li>span{width:32px;height:32px;display:grid;place-items:center;flex:0 0 32px;line-height:1}
+main .v20-workflow-list li.is-current{border-color:#aa5728;background:#fff4eb;border-radius:10px;box-shadow:inset 3px 0 #ab5727}
+main .v21-step-button{gap:8px;min-height:44px;align-items:center;justify-content:space-between;padding:8px 11px;max-width:100%;border-color:#7897a6}
+main .v21-step-button svg{width:17px;height:17px;flex:0 0 17px;display:block}
+main .v21-step-button .v22-step-label{color:inherit;line-height:1.35;min-width:0}
+main .v21-step-button[aria-pressed=true] .v22-step-label,main .v21-step-button:hover .v22-step-label{color:#fff}
+main #workflow-record{min-width:0;scroll-margin-top:calc(var(--header-height,90px) + 22px)}
+main #workflow-record:focus{outline:3px solid #a44d20;outline-offset:4px}
+main .v22-cell-label{display:none}
+main .v20-example-table th,main .v20-example-table td{overflow-wrap:break-word;word-break:normal}
+main .v20-status{display:inline-flex;align-items:center;justify-content:center;text-align:center;line-height:1.4;overflow-wrap:break-word;word-break:normal;white-space:normal}
+main .v20-status[data-status-tone=pending]{color:#87380f;background:#fff0e0;border-color:#d8a77e}
+main .v20-status[data-status-tone=progress]{color:#17475e;background:#e5f0f5;border-color:#a2beca}
+main .v20-status[data-status-tone=complete]{color:#235b45;background:#e3f0e9;border-color:#bfd7ca}
+main .v20-technical summary{display:list-item;padding-inline:0;line-height:1.4}
+main .v20-technical summary:focus-visible{outline-offset:3px}
+main .v20-technical summary::marker{font-size:.87em}
+main .v20-video-actions .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px}
+main .v20-video-actions .btn svg{width:18px;height:18px;display:block;flex:none}
+main .v20-compact-card .product-link{display:inline-flex;align-items:center;gap:7px;min-height:30px}
+main .v20-compact-card .product-link svg{width:17px;height:17px;display:block;flex:none}
+main .v20-evidence-section .v11-value-band{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:16px}
+main .v20-evidence-section .v11-value-band>div{min-width:0}
+main .v20-evidence-section .v11-value-band>.btn{display:flex;align-items:center;gap:8px;min-height:44px}
+main .v20-evidence-section .v11-value-band>.btn svg{width:18px;height:18px;flex:none;display:block}
+html[lang=ja] main .v20-module-hero h1{font-weight:740;letter-spacing:-.02em}
+html[lang=ja] main .v20-module-hero h2,html[lang=ja] main .v22-capabilities h2,
+html[lang=ja] main .v20-ai-narrative strong,html[lang=ja] main #workflow h2{
+ line-break:strict;word-break:normal;overflow-wrap:normal;letter-spacing:0;text-wrap:balance;line-height:1.38;
+}
+html[lang=ja] main .v22-capabilities .v11-problem h2{max-width:none}
+@media(max-width:1050px){
+ main .v20-capabilities article{display:block;min-height:0}
+ main .v20-capabilities article h3{margin:12px 0 6px}
+ main .v22-gateway .v22-hero-facts>div{grid-template-columns:minmax(0,1fr)}
+ main .v22-gateway .v22-hero-facts dd{padding-left:30px}
+}
+@media(max-width:760px){
+ main .v20-module-hero h1{font-size:clamp(2.05rem,8.6vw,3rem);line-height:1.12}
+ main .v20-module-hero .page-hero-inner{padding-block:28px 36px}
+ main .v20-capabilities article{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto 1fr;min-height:0;padding:16px;column-gap:12px}
+ main .v20-capabilities article h3{margin:0 0 5px}
+ main .v20-capabilities article p{font-size:1rem}
+ main .v20-capabilities article>.v11-symbol{grid-row:1/3}
+ main .v20-ai-narrative{padding-left:0;border-left:0}
+ main .v20-ai-narrative>div{gap:12px}
+ main .v20-evidence-section .v11-value-band{grid-template-columns:44px minmax(0,1fr);align-items:start;padding:18px}
+ main .v20-evidence-section .v11-value-band>.btn{grid-column:1/-1;justify-content:center;width:100%}
+ main .v22-hero-example{padding:20px}
+ main .v22-triage .v22-hero-facts{grid-template-columns:1fr}
+ main .v20-compact-card .product-link{min-height:32px}
+ main .v20-module-hero .page-hero-inner>div:first-child>p{font-size:1.04rem}
+}
+@media(max-width:600px){
+ /* Tables remain semantic. On narrow displays each row becomes a readable labeled record. */
+ main .v20-example-table{display:block;position:relative;width:100%;font-size:1rem;margin:16px 0}
+ main .v20-example-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ main .v20-example-table tbody{display:grid;gap:12px;width:100%}
+ main .v20-example-table tbody tr:not([hidden]){display:block;border:1px solid #b5ccd6;border-radius:9px;padding:0;overflow:hidden;background:#fff}
+ main .v20-example-table tbody th,main .v20-example-table tbody td{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:10px;text-align:left;align-items:start;padding:11px 12px;border:0;border-top:1px solid #d5e2e8;width:100%!important;min-width:0;line-height:1.5;overflow-wrap:break-word}
+ main .v20-example-table tbody th[scope=row]{display:block;border-top:0;background:#edf4f6;padding:12px;font-weight:750}
+ main .v20-example-table tbody td>span{min-width:0}
+ main .v20-example-table .v22-cell-label{display:block;font-size:.88rem;color:#435d6c;font-weight:650}
+ main .v20-example-table .v20-status{justify-self:start;max-width:100%;white-space:normal;padding:5px 8px;font-size:.9rem}
+ main .v20-example-table tbody tr.is-current{border-color:#a94c1d;box-shadow:inset 3px 0 #a94c1d}
+ main .v20-example-table tbody tr.is-current>*{background:#fff2e7}
+ main .v21-triage-table[data-v21-stage="0"] tbody th,
+ main .v21-triage-table[data-v21-stage="1"] tbody td:nth-child(2),
+ main .v21-triage-table[data-v21-stage="1"] tbody td:nth-child(3),
+ main .v21-triage-table[data-v21-stage="2"] tbody td:last-child{background:#fff2e7}
+}
+@media(prefers-reduced-motion:reduce){main .v20-workflow-list *,main .v20-example-table *,main .v22-hero-example *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* Consistent card borders after earlier inner-page styles. */
+main .v20-capabilities article{border:1px solid #b0c6d1!important;border-top:3px solid #82aebe!important}
+main .v20-capabilities article:nth-child(2){border-top-color:#bc794b!important}
+main .v20-capabilities article:nth-child(3){border-top-color:#679c8b!important}
+@media(max-width:760px){main .v20-capabilities article{border-top:1px solid #b0c6d1!important;border-left:3px solid #82aebe!important}main .v20-capabilities article:nth-child(2){border-top-color:#b0c6d1!important;border-left-color:#bc794b!important}main .v20-capabilities article:nth-child(3){border-top-color:#b0c6d1!important;border-left-color:#679c8b!important}}

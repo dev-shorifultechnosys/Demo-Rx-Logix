@@ -1,0 +1,30 @@
+/* V10 – shared navigation targets, Japanese layout and footer.
+   No new external fonts, icon requests, or motion dependencies. */
+html[lang="ja"] body{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;line-height:1.75;letter-spacing:0}
+html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3{letter-spacing:0;line-height:1.35;overflow-wrap:anywhere}
+html[lang="ja"] .eyebrow,html[lang="ja"] .tag{letter-spacing:.02em;text-transform:none}
+html[lang="ja"] .v6-hero-copy h1{font-size:clamp(2rem,4.1vw,4.9rem)}
+html[lang="ja"] .nav-button{line-height:1.4}
+html[lang="ja"] .equation a>div,html[lang="ja"] .v5-footer-col a{overflow-wrap:anywhere}
+.v10-footer-return{display:flex;justify-content:center;align-items:center;padding-block:2px 28px}
+.v10-back-home{color:#fff;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #6b8497;border-radius:6px;font-size:.9rem;font-weight:650;padding:10px 19px;background:#203c50}
+.v10-back-home .rx-line-icon{width:18px;height:18px;color:#ffc19b}
+.v10-back-home:hover{border-color:#f5ac7c;background:#294b61}
+.v10-back-home:focus-visible{outline:3px solid #ffb384;outline-offset:4px}
+.v10-film-close{border-color:#aac0cf;background:#fff}
+.v10-film-close[hidden]{display:none}
+.site-header .lang,.site-header .search-icon{min-height:44px}
+.v5-footer-bottom a,.v5-footer-bottom button{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:760px){
+ .site-header .search-icon{width:44px;min-width:44px}
+ .site-header .lang{min-width:44px;justify-content:center;padding-inline:2px}
+ .header-inner .brand{flex-shrink:0}
+ .v5-social>a{min-width:44px;min-height:44px}
+}
+@media(max-width:380px){
+ .header-inner .brand img{width:72px}
+ .header-inner{gap:3px}
+ .header-demo{padding-inline:7px}
+ html[lang="ja"] .v6-hero-copy h1{font-size:clamp(1.85rem,8.5vw,2.2rem)}
+}
+@media(prefers-reduced-motion:reduce){.v10-back-home{transition:none}}

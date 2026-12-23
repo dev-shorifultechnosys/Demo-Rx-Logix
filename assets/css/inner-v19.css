@@ -1,0 +1,73 @@
+/* V19 · product evidence, editorial presentation, no fabricated product screens.
+   Loaded only on inner pages; homepage/navigation assets are unchanged. */
+main .v19-module-hero{position:relative;background:radial-gradient(ellipse at 90% 34%,#e1eef2 0,transparent 62%),linear-gradient(100deg,#fff 25%,#f5f9fa);border-bottom:1px solid #dce7eb}
+main .v19-module-hero.group-report{background:radial-gradient(ellipse at 90% 34%,#f4e9de 0,transparent 62%),linear-gradient(100deg,#fff 25%,#fbf9f6)}
+main .v19-module-hero.group-signal{background:radial-gradient(ellipse at 90% 34%,#e1efea 0,transparent 62%),linear-gradient(100deg,#fff 25%,#f5faf8)}
+main .v19-module-hero.group-data{background:radial-gradient(ellipse at 90% 34%,#e9e5f3 0,transparent 62%),linear-gradient(100deg,#fff 25%,#f8f7fb)}
+main .v19-module-hero .page-hero-inner{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(24px,4.2vw,70px);padding-block:clamp(40px,5.8vw,93px);min-height:0;align-items:center}
+main .v19-module-hero h1{font-size:clamp(2.65rem,4.5vw,5.1rem);line-height:1.04;letter-spacing:-.05em}
+main .v19-module-hero p{max-width:49ch;font-size:clamp(1.06rem,1.35vw,1.26rem);line-height:1.6}
+main .v19-product-media{margin:0;min-width:0;padding:clamp(10px,1.2vw,19px);border-radius:14px;border:1px solid #cbdde5;background:#fff;box-shadow:0 24px 56px -28px #214c656d}
+main .v19-art-link{display:block;border:1px solid #cfdee4;border-radius:6px;overflow:hidden}
+main .v19-art-link img{display:block;width:100%;height:auto;transition:transform .25s ease}
+main .v19-art-link:hover img{transform:scale(1.018)}
+main .v19-art-link:focus-visible{outline:3px solid #a34b20;outline-offset:3px}
+main .v19-product-media figcaption{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:12px 2px 1px;color:#455e70;font-size:.79rem;line-height:1.4}
+main .v19-product-media figcaption a{white-space:nowrap;color:#a44b22;font-weight:700}
+main .v19-task-list{border-left:1px solid #cedee4;padding:9px 0 9px clamp(20px,4vw,56px);color:#17364c;min-width:0}
+main .v19-task-list h2{font-size:clamp(1.36rem,2vw,1.8rem);line-height:1.25;margin:0 0 14px;letter-spacing:-.025em}
+main .v19-task-list ul{list-style:none;margin:0 0 20px;padding:0}
+main .v19-task-list li{display:flex;align-items:center;gap:11px;padding:13px 0;border-bottom:1px solid #d0dfe5;font-weight:650;font-size:1.03rem}
+main .v19-task-list li .rx-line-icon{width:20px;height:20px;flex:none;color:#a94b22}
+main .v19-task-list .text-link{font-size:.94rem}
+main .v19-module-hero+section.v11-jump{position:relative}
+main .v11-problem h2{color:#102c40}
+main .v11-capabilities{gap:17px}
+main .v11-capabilities article{border-radius:9px;box-shadow:none;min-height:160px}
+main .v11-capabilities article h3{font-size:1.2rem}
+main .v11-capabilities article p{font-size:1rem}
+main .v17-workflow-layout{grid-template-columns:minmax(0,.64fr) minmax(0,1.36fr)}
+main .v17-workflow-layout .workflow-steps{background:transparent;border:0;box-shadow:none;padding:0;gap:0;color:#16374d;border-left:2px solid #9ebdca;border-radius:0}
+main .v17-workflow-layout .workflow-steps>div{border:0;border-bottom:1px solid #d6e4e9;color:#16374d;background:transparent;min-height:68px;padding:14px 20px;border-radius:0}
+main .v17-workflow-layout .workflow-steps>div:last-child{border:0}
+main .v17-workflow-layout .workflow-steps span{color:#a94b22}
+main .v11-example{background:#fff;border:1px solid #d6e3e9;box-shadow:0 18px 38px -28px #20445c70}
+main .v19-ai-narrative{padding:0 0 0 clamp(18px,4vw,50px);border-left:1px solid #7797a5}
+main .v19-ai-narrative>div{display:flex;align-items:flex-start;gap:15px;padding:16px 0;border-bottom:1px solid #43697c}
+main .v19-ai-narrative>div .v11-symbol{flex:none;color:#f2b184;background:#ffffff0b;border-color:#557b8c}
+main .v19-ai-narrative>div span{min-width:0;display:block}
+main .v19-ai-narrative small{display:block;color:#d1e3ed;font-size:.8rem;margin:0 0 5px}
+main .v19-ai-narrative strong{display:block;color:#fff;font-size:1.12rem;line-height:1.45}
+main .v19-ai-narrative p{color:#d6e7ed;font-size:.95rem;line-height:1.6;margin:16px 0 0}
+main .v19-evidence{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;margin-top:18px;border:1px solid #d5e3e9;border-radius:9px;background:#fff;padding:20px}
+main .v19-evidence-label{display:flex;align-items:flex-start;gap:12px}
+main .v19-evidence-label h3{font-size:1.15rem;margin:1px 0 6px}
+main .v19-evidence-label p{font-size:.89rem;color:#476174;line-height:1.55;margin:0}
+main .v19-evidence-links{display:grid;gap:10px;justify-items:end;text-align:right;font-size:.9rem}
+main .v19-evidence details{grid-column:1/-1;border:0!important;padding:0!important;border-top:1px solid #dce7eb!important;border-radius:0!important}
+main .v19-evidence details dl{margin:4px 0 8px}
+main .v19-evidence details dt{font-weight:700;margin-top:10px;color:#18384c}
+main .v19-evidence details dd{margin:3px 0 10px;line-height:1.6;color:#486374}
+main .v19-card img{display:block;width:100%;height:auto;border:1px solid #d7e4e9;border-radius:6px;margin-bottom:15px}
+main .v19-card{border-radius:9px;min-height:0}
+main .v19-card .product-card-top{margin-bottom:10px}
+main .v19-domain-product{border-left:2px solid #afc9d3;padding:22px}
+@media(prefers-reduced-motion:no-preference){
+  main .v19-product-media{animation:v19-media-in .66s cubic-bezier(.19,.7,.35,1) both}
+  @keyframes v19-media-in{from{transform:translateY(13px);opacity:.85}to{transform:translateY(0);opacity:1}}
+}
+@media(max-width:900px){main .v17-workflow-layout{grid-template-columns:1fr}}
+@media(max-width:760px){
+ main .v19-module-hero .page-hero-inner{grid-template-columns:1fr;gap:23px;padding-block:30px 35px}
+ main .v19-module-hero h1{font-size:clamp(2.5rem,8.3vw,3.65rem)}
+ main .v19-module-hero p{font-size:1.02rem;line-height:1.55}
+ main .v19-task-list{padding:10px 0 0;border-left:0;border-top:1px solid #d2e2e8}
+ main .v19-task-list li{font-size:.96rem;padding:10px 0}
+ main .v19-product-media{padding:10px}
+ main .v19-product-media figcaption{font-size:.73rem;gap:8px}
+ main .v11-capabilities article{min-height:0}
+ main .v19-ai-narrative{padding:0 0 0 16px}
+ main .v19-evidence{grid-template-columns:1fr;padding:15px}
+ main .v19-evidence-links{justify-items:start;text-align:left}
+}
+@media(prefers-reduced-motion:reduce){main .v19-product-media,main .v19-product-media *{animation:none!important;transition:none!important}}
