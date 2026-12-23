@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "assertions_of_open_state_and_focus": 53,
+  "scope": "Isolated controller DOM fixture with deterministic hover timers; no real browser rendering",
+  "hover_open_ms": 180,
+  "hover_close_ms": 320
+}

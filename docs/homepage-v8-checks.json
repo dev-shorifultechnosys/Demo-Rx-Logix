@@ -1,0 +1,27 @@
+{
+  "index.html": {
+    "section_count": 13,
+    "equation_links": 4,
+    "original_logos": 9,
+    "decorative_copies": 9,
+    "core_products": 3,
+    "domain_links": 8,
+    "lifecycle_stages": 5,
+    "ai_steps": 2,
+    "inline_film_sources": 2,
+    "captions": 2
+  },
+  "ja/index.html": {
+    "section_count": 13,
+    "equation_links": 4,
+    "original_logos": 9,
+    "decorative_copies": 9,
+    "core_products": 3,
+    "domain_links": 8,
+    "lifecycle_stages": 5,
+    "ai_steps": 2,
+    "inline_film_sources": 2,
+    "captions": 2
+  },
+  "workbook_trace": "113 of 113 IDs match"
+}

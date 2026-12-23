@@ -1,0 +1,47 @@
+{
+  "index.html": {
+    "section_count": 13,
+    "cube_meaningful_picture": 1,
+    "decorative_layers": 3,
+    "equation_links": 4,
+    "original_logos": 9,
+    "core_product_links": 3,
+    "domain_links": 8,
+    "lifecycle_stages": 5,
+    "ai_steps": 2,
+    "inline_film_sources": 2,
+    "captions": 2
+  },
+  "ja/index.html": {
+    "section_count": 13,
+    "cube_meaningful_picture": 1,
+    "decorative_layers": 3,
+    "equation_links": 4,
+    "original_logos": 9,
+    "core_product_links": 3,
+    "domain_links": 8,
+    "lifecycle_stages": 5,
+    "ai_steps": 2,
+    "inline_film_sources": 2,
+    "captions": 2
+  },
+  "home_section_intro_lengths": [
+    17,
+    9,
+    9,
+    8,
+    11,
+    12,
+    8,
+    15,
+    15,
+    8,
+    10
+  ],
+  "hero_animation_source_check": "PASS: one-time 1.98s assembly, 3 decorative masks, reduced-motion/print fallback and original final image",
+  "hero_assets_sha256": {
+    "platform.webp": "612c51f424ec4674fa87299823a82288d541c72b5efb5aac6b276b2312d99e46",
+    "cube.png": "6ebb4944ba5915283208a0a806e6e8262deaf8afd7b402750f8e4737735eb854"
+  },
+  "browser_visual_validation": "Pending: CSS structure verified only"
+}

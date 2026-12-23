@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "prior_routes_retained": 138,
+  "shared_visual_system_pages": 148,
+  "direct_heading_intro_checks": 195,
+  "cost_chart_pages": 4,
+  "direct_domain_recommendations": 16,
+  "new_archived_webinar_pages": 10,
+  "public_artwork_module_pages": 8,
+  "interactive_review_pages": 26,
+  "module_pages": 28,
+  "report_mode_pages": 2,
+  "explicit_example_hero_pages": 20,
+  "datahub_pages": 2,
+  "analytics_chart_pages": 2,
+  "scope": "Generated markup and source integrity only; no fresh rendered browser, live Salesforce or client acceptance."
+}

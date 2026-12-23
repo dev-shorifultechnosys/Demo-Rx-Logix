@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "actual_products": 6,
+  "shared_shell_comparisons": 138,
+  "inner_pages": 136,
+  "unchanged_homepages": 2,
+  "module_pages": 28,
+  "contextual_demo_links": 28,
+  "technical_questions": 84,
+  "text_led_module_pages": 16,
+  "actual_product_media_pages": 12,
+  "scope": "Source/asset integrity and bilingual content structure; visual browser, permissions and media approval unverified."
+}

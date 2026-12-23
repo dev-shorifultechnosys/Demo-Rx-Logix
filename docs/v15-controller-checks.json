@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "assertions_of_open_state_and_focus": 24,
+  "scope": "Isolated controller DOM fixture; no real browser rendering"
+}

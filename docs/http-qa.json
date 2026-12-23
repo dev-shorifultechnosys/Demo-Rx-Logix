@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "requests": 367,
+  "pages": 148,
+  "assets": 62,
+  "video_ranges": "MP4 and WebM: PASS",
+  "missing_and_private_routes": "PASS"
+}

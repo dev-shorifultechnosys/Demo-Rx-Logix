@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "shared_shell_comparisons": 138,
+  "inner_pages": 136,
+  "english_intro_checks": 114,
+  "unchanged_homepages": 2,
+  "module_pages": 28,
+  "contextual_module_demo_checks": 28,
+  "domain_pages": 16,
+  "contextual_domain_demo_checks": 16,
+  "hero_kinds": {
+    "pv-agreements": "obligation",
+    "pv-analytics": "analytics",
+    "pv-case-management": "product-art",
+    "pv-central": "operations",
+    "pv-clinical": "study",
+    "pv-datahub": "hub",
+    "pv-gateway": "exchange",
+    "pv-portal": "followup",
+    "pv-publisher": "publishing",
+    "pv-quality": "resolution",
+    "pv-reports": "product-art",
+    "pv-risk-manager": "mitigation",
+    "pv-signal": "product-art",
+    "pv-triage": "priority"
+  },
+  "browser": "NOT RUN",
+  "native_Japanese": "PENDING"
+}

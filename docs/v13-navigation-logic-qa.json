@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "dynamic_route_checks": 2368,
+  "history_error_fallback_checks": 32,
+  "controller": "localURL used by search, typo suggestions, filter redirects, confirmation",
+  "browser": "NOT RUN"
+}

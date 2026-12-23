@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "shared_shell_comparisons": 138,
+  "unchanged_nonmodule_pages": 110,
+  "unchanged_homepages": 2,
+  "module_pages": 28,
+  "technical_questions": 84,
+  "text_led_pages": 16,
+  "responsive_records": 82,
+  "official_video_resource_pages": 12,
+  "exact_product_art_pages": 12,
+  "interactive_case_workflows": 8,
+  "product_specific_text_heroes": 6,
+  "scope": "HTML, assets, bilingual workflow, source link and shared-shell integrity. Browser rendering, video playback and release approvals not verified."
+}

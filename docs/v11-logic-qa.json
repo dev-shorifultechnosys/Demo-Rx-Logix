@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Isolated controller logic, not real-browser execution",
+  "reports": [
+    {
+      "locale": "EN",
+      "module_filter_counts": "14/3/4/5/4/1 PASS",
+      "five_year_accumulation": "350 / 300 PASS",
+      "negative_and_zero_cost": "PASS",
+      "ROI": "50% PASS"
+    },
+    {
+      "locale": "JA",
+      "module_filter_counts": "14/3/4/5/4/1 PASS",
+      "five_year_accumulation": "350 / 300 PASS",
+      "negative_and_zero_cost": "PASS",
+      "ROI": "50% PASS"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "assertions": 216,
+  "scope": "deterministic fixture: step selection, row/column highlighting, announcements, reset, focus, replay and reduced motion"
+}

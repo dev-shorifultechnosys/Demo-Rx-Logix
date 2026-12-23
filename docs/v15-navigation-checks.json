@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "html_documents": 140,
+  "bilingual_routes": 138,
+  "non_header_content_byte_identical": 140,
+  "unchanged_original_assets_excluding_app_controller": 46,
+  "desktop_links_per_menu": {
+    "platform": 23,
+    "solutions": 9,
+    "ai": 3,
+    "interact": 8,
+    "company": 6
+  },
+  "mobile_direct_links_per_page": 49,
+  "module_link_instances_checked": 3920,
+  "browser_geometry": "NOT RUN: executable missing",
+  "native_japanese": "PENDING"
+}

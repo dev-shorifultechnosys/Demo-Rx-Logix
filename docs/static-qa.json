@@ -1,0 +1,10 @@
+{
+  "routes": 148,
+  "english": 74,
+  "japanese": 74,
+  "internal_reference_checks": 24816,
+  "anchor_checks": 686,
+  "images_with_alt_checked": 1176,
+  "errors": [],
+  "browser_matrix": "NOT RUN: browser binary unavailable; cloud browser refused file protocol and local server connection."
+}

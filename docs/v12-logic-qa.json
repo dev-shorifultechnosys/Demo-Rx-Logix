@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "unapproved_and_expired_claims": "PASS",
+  "independent_approval": "PASS",
+  "production_preview_removal": "PASS (temporary release build EN/JA)",
+  "approved_fixture_render_and_expiry": "PASS (temporary synthetic build)",
+  "event_boundary_and_booking": "PASS",
+  "consented_source_and_withdrawal": "PASS",
+  "browser": "NOT RUN"
+}

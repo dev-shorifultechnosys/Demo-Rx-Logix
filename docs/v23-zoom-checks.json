@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "assertions": 20,
+  "scope": "Isolated EN/JA zoom dialog, explicit activation, modifier fallback, exact image source, label, close and focus restoration; not browser rendering or native Escape verification"
+}

@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "assertions": 36,
+  "scope": "Real calculator code with isolated EN/JA DOM fixture; equal inputs, period, ROI zero, invalid fields and chart values; not a browser rendering"
+}

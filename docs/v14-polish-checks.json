@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "bilingual_routes": 138,
+  "retained_image_and_media_assets": 31,
+  "original_route_comparisons": 138,
+  "localized_time_elements": {
+    "en": 90,
+    "ja": 90
+  },
+  "sections_preserved_per_homepage": 13,
+  "selected_color_contrast_ratios": {
+    "hero_primary_white_on_orange": 4.8,
+    "header_primary_white_on_orange": 5.11,
+    "hero_orange_on_white": 5.2,
+    "equation_caption_on_pale_blue": 6.72,
+    "footer_link_on_navy": 10.28,
+    "cta_copy_on_darkest_gradient_stop": 5.27
+  },
+  "css_breakpoint_and_touch_source_rules": "PASS (declaration assertions only)",
+  "browser_geometry": "NOT RUN",
+  "native_japanese": "PENDING"
+}
